@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CRUD Operations</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        
+        <!-- 1. نموذج الإضافة والتعديل (في الأعلى) -->
+        <form id="comment-form">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+            </div>
+        
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+        
+            <div>
+                <label for="comment">Comment:</label>
+                <textarea id="comment" rows="4" required></textarea>
+            </div>
+        
+            <button type="submit">Post Comment</button>
+        </form>
+
+        <!-- 2. عرض التعليقات -->
+        <div id="comments">
+            <p>Loading comments...</p>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
